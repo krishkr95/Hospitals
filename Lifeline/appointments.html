@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Lifeline Multispeciality Hospital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1><i class="fas fa-hand-holding-medical"></i> LIFELINE</h1>
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointments.html" class="btn btn-primary"
+                            style="color:white; padding: 0.5rem 1.5rem;">Book Now</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="banner-content">
+            <h1>Make An Appointment</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a> <span>/</span> Appointment
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="form-card">
+                    <div class="text-center" style="margin-bottom: 2.5rem;">
+                        <span class="sub-heading">Booking Form</span>
+                        <h2>Request Your Consultation</h2>
+                        <p>Fill in the details below and we'll confirm your slot within 2 hours.</p>
+                    </div>
+
+                    <form id="appointmentForm">
+                        <div
+                            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" placeholder="Enter phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dept">Select Department *</label>
+                                <select id="dept" required>
+                                    <option value="">-- Choose Department --</option>
+                                    <option>Cardiology</option>
+                                    <option>Neurology</option>
+                                    <option>Orthopaedics</option>
+                                    <option>Pediatrics</option>
+                                    <option>Oncology</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time *</label>
+                                <select id="time" required>
+                                    <option value="">-- Choose Time Slot --</option>
+                                    <option>Morning (09:00 AM - 12:00 PM)</option>
+                                    <option>Afternoon (12:00 PM - 04:00 PM)</option>
+                                    <option>Evening (04:00 PM - 08:00 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="message">Medical Concerns (Optional)</label>
+                            <textarea id="message" rows="5"
+                                placeholder="Briefly describe your health concern"></textarea>
+                        </div>
+
+                        <div class="text-center" style="margin-top: 2rem;">
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; max-width: 300px; padding: 1.2rem;">Confirm Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <h2 style="color: white; margin-bottom: 1.5rem;"><i class="fas fa-hand-holding-medical"></i>
+                            LIFELINE</h2>
+                    </div>
+                    <p>Leading the way in medical excellence and patient care since 1998.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Important Notice</h3>
+                    <p style="font-size: 0.9rem; opacity: 0.8;">In case of emergency, please call our 24/7 helpline
+                        immediately instead of using the online form.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links" style="opacity: 0.8;">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Health Ave, Medical City</li>
+                        <li><i class="fas fa-phone"></i> +1 (800) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lifeline Multispeciality Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/18001234567" class="floating-chat" title="WhatsApp Us" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
